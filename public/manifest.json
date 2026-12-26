@@ -1,0 +1,9 @@
+{
+  "name": "LumiTama",
+  "short_name": "LumiTama",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090617",
+  "theme_color": "#090617",
+  "icons": []
+}

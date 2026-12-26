@@ -1,11 +1,21 @@
-<div align="center">
+# LumiTama — Anime Cyber Pet
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A React + Vite + TypeScript web application ported from the original Android project.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Interactive anime cyber fox pet room with dynamic day/night lighting and canvas animations
+- Care actions (feed, play, wash, sleep, pet), stats, leveling, and evolution stages
+- Neon shop with category filters and skins wardrobe
+- Five arcade mini-games (Coin Rain, Fox Jump, Pixel Puzzle, Neon Rhythm, Moon Fishing)
+- Daily quests, achievements, localStorage persistence, and synthesized Web Audio chiptune music/SFX
+- Chat screen with offline fallback replies and optional Gemini API key mode
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+The dev server runs on port `3000` (`http://localhost:3000`).
